@@ -1,336 +1,330 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vishvas Parmar | ML & Data Science Portfolio</title>
-    
-    <!-- Fonts & Icons -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- EmailJS Initialization -->
-    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vishvas Parmar | Software Engineer · Python Backend &amp; Applied AI</title>
+  <meta name="description" content="Vishvas Parmar, a software engineer in Gujarat, India. Explore Python backend development, FastAPI services, applied AI and machine learning projects with benchmarks and source code.">
+  <meta property="og:title" content="Vishvas Parmar | Software Engineer · Python Backend &amp; Applied AI">
+  <meta property="og:description" content="Explore my Python APIs, local file sharing, AI code analysis and machine learning evaluation projects. View engineering decisions, benchmark results and GitHub repositories.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vishvas Parmar">
+  <link rel="preload" as="font" href="fonts/dm-sans/files/dm-sans-latin-wght-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio-data.js"></script>
+  <script defer src="portfolio.js"></script>
 </head>
 <body>
-
-    <a href="#main-content" class="skip-link">Skip to content</a>
-
-    <div class="bg-elements">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path d="M8 21.7v-3.4c-3.4 1-4.1-1.4-4.1-1.4-.6-1.5-1.5-1.8-1.5-1.8M16 21.7v-3.9c0-1.2-.4-1.8-1-2.3 3.3-.4 6.7-1.6 6.7-7a5.3 5.3 0 0 0-1.5-3.7c.2-1 .2-2.2-.3-3.4 0 0-1.4-.4-4.4 1.6a15 15 0 0 0-7 0c-3-2-4.4-1.6-4.4-1.6a6 6 0 0 0-.3 3.4 5.3 5.3 0 0 0-1.5 3.7c0 5.4 3.4 6.6 6.7 7-.6.5-1 1.2-1 2.6"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M7 10v7m4-7v7m0-4c0-4.4 6-4.4 6 0v4M7 7v.2" stroke-width="2.25"/></symbol>
+  <symbol id="spark" viewBox="0 0 54 54"><path d="M22 4C20 22 16 25 3 27c13 2 17 6 18 23 4-16 7-21 21-23C27 25 25 21 22 4ZM43 2c-1 8-3 9-8 10 6 1 7 2 8 9 2-7 3-8 9-9-6-1-7-2-9-10Z"/></symbol>
+</svg>
+<a class="skip" href="#about">Skip to introduction</a>
+<header id="top"><div class="bound topbar">
+  <a class="logo" href="#top" aria-label="Vishvas Parmar home"><img src="mark.svg" width="61" height="45" alt=""></a>
+  <nav aria-label="Main" id="navigation">
+    <a href="#about">About me</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#experience" hidden>Experience</a>
+  </nav>
+  <a class="pill" href="#contact">Contact me <svg><use href="#arrow"/></svg></a>
+  <button id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><span></span><span></span></button>
+</div></header>
+<main>
+  <section class="bound intro" id="about">
+    <div class="portrait">
+      <figure>
+        <img id="photo" src="profile.webp"
+             srcset="profile-480.webp 480w, profile-768.webp 768w, profile.webp 1122w"
+             sizes="(max-width: 780px) min(45.1vw, 230px), (max-width: 1050px) 28.82vw, min(26.93vw, 360px)"
+             width="1122" height="1402" fetchpriority="high"
+             alt="Portrait of Vishvas Parmar wearing dark-framed glasses and a black shirt">
+        <figcaption><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="2.7"/></svg> Gujarat, India</figcaption>
+      </figure>
+      <svg class="rays" viewBox="0 0 86 86" aria-hidden="true"><path d="M48 57Q29 48 11 44M58 41 34 11M71 32 69 5"/></svg>
+      <svg class="sticker" viewBox="0 0 104 104" aria-hidden="true">
+        <path class="badge" d="M52 4 61 12 73 8 78 20 91 22 90 34 101 42 95 52 101 63 90 70 91 83 78 85 73 96 61 93 52 101 43 93 30 96 26 85 13 83 14 70 3 63 9 52 3 42 14 34 13 22 26 20 30 8 43 12Z"/>
+        <path d="M32 57C38 79 65 82 73 55M29 59l6-5m35-2 6 5M44 35l-1 10m18-10-1 10"/>
+      </svg>
     </div>
-
-    <!-- Back to Top -->
-    <div id="backToTop"><i class="fas fa-chevron-up"></i></div>
-
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation"> 
-        <div class="logo">Vishvas Parmar</div>
-        <ul class="nav-links" id="nav-links" aria-hidden="false">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#journey">Journey</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <button class="mobile-toggle" id="mobile-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="fas fa-bars" aria-hidden="true"></i>
-        </button>
-    </nav>
-
-    <main id="main-content" tabindex="-1">
-    <!-- Hero -->
-    <header class="hero" id="home">
-        <div class="hero-text reveal">
-            <h4><i class="fas fa-microchip"></i> Available for Opportunities</h4>
-            <span class="hero-name">Hi, I'm <span class="gradient-text">Vishvas Parmar</span></span>
-            <h1>Turning <span class="gradient-text">Data</span> into Predictive <span class="gradient-text">Intelligence</span></h1>
-            <p>Final-year Computer Engineering student specialized in building robust Machine Learning models and deploying them as scalable web applications.</p>
-            <div style="display: flex; gap: 15px; justify-content: inherit;">
-                <a href="#projects" class="btn btn-primary">Explore Work <i class="fas fa-arrow-right"></i></a>
-                <a href="assets/Vishvas_Parmar_CV.pdf" class="btn btn-outline" download target="_blank" id="download-cv" aria-label="Download CV"><i class="fas fa-download"></i> Download CV</a>
-            </div>
+    <div class="bio">
+      <div class="script hello">Hey, I’m <svg viewBox="0 0 76 44" aria-hidden="true"><path d="M3 27c28-28 58-19 42-9-15 10-17-17 27-13M59 1l13 4-8 11"/></svg></div>
+      <h1>Vishvas <span>Parmar<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17Q143-4 296 10 158 6 65 21"/></svg></span></h1>
+      <h2>Software Engineer | Python Backend &amp; Applied AI</h2>
+      <p>I'm a Computer Engineering graduate who builds Python backend applications and applied AI systems. My projects focus on reliable APIs, automated testing, efficient data processing, LLM integration, and practical machine learning.</p>
+      <p>I enjoy understanding how systems work, identifying failure points, and improving their reliability through measurable engineering decisions.</p>
+      <div class="actions">
+        <a class="pill primary" href="#projects">See my projects <svg viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+        <a class="pill resume" href="Vishvas_Parmar_Resume.pdf" download="Vishvas_Parmar_Resume.pdf">Download résumé <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
+        <a class="social" href="https://github.com/vishvas2001" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+        <a class="social" href="https://www.linkedin.com/in/vishvas-parmar-1809b0280" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a>
+      </div>
+      <p class="availability">Open to entry-level software, Python backend and AI engineering roles.</p>
+    </div>
+  </section>
+  <section class="bound block" id="projects">
+    <h2>Featured projects <svg aria-hidden="true"><use href="#spark"/></svg></h2>
+    <div class="projects">
+      <article>
+        <h3><button class="project-open" aria-haspopup="dialog" aria-label="RepoAtlas engineering details">
+          <span class="cover repo"><svg viewBox="0 0 320 200" aria-hidden="true"><g transform="translate(160 102) rotate(-12)"><path d="M-90-40h78l17 16h85V61H-90Z" fill="#93b2ff"/><rect x="-76" y="-57" width="150" height="93" rx="5" fill="#fff"/><rect x="-68" y="-45" width="150" height="85" rx="4" fill="#fdfdf5"/><path d="M-94-23H94L84 67H-84Z" fill="#2c55e1"/><path d="M-19 8l-15 14 15 14M19 8l15 14-15 14M6 3-6 41" stroke-width="5" stroke="#fff"/></g></svg></span>
+          <span class="name">RepoAtlas <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button></h3>
+        <p class="summary">Large repositories can exceed a model’s context window. RepoAtlas summarizes individual files, then uses those summaries to explain the architecture.</p>
+        <p class="stack">Python · FastAPI · Pydantic · SQLite · Ollama · Docker · uv</p>
+        <p class="note"><strong>About 7.9× faster</strong> with a warm cache in one 12-file benchmark.</p>
+        <div class="project-actions">
+          <button class="details" aria-haspopup="dialog" aria-label="Engineering details for RepoAtlas">Engineering details →</button>
+          <a class="source" href="https://github.com/vishvas2001/Repoatlas" target="_blank" rel="noopener noreferrer" aria-label="RepoAtlas on GitHub"><svg aria-hidden="true"><use href="#github"/></svg> GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        <div class="hero-visual reveal">
-            <div class="profile-container">
-                <div class="profile-bg"></div>
-                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Vishvas&backgroundColor=0b0e14" alt="Vishvas Parmar" class="profile-img" loading="lazy" decoding="async" width="320" height="320">
-            </div>
+        <template>
+          <h3>Engineering decisions</h3>
+          <ul>
+            <li>A two-stage map-reduce pipeline combines structured Pydantic file summaries with the repository tree.</li>
+            <li>SHA-256 hashes identify unchanged files so SQLite can return their summaries without another LLM call.</li>
+            <li>The same interface supports local Ollama models and OpenAI-compatible providers. Automated tests use mock providers.</li>
+          </ul>
+          <h3>One cold and warm run · 12 files</h3>
+            <table aria-label="RepoAtlas benchmark"><thead><tr><th scope="col">Cache</th><th scope="col">Time</th><th scope="col">LLM calls</th></tr></thead>
+              <tbody><tr><th scope="row">Cold</th><td>309.598 s</td><td>13</td></tr>
+              <tr><th scope="row">Warm</th><td>39.194 s</td><td>1</td></tr></tbody>
+            </table>
+            <p>That’s 92.31% fewer logical LLM calls and about a 7.9× speedup in this comparison. Results depend on the repository, model and cache state.</p>
+        </template>
+      </article>
+      <article>
+        <h3><button class="project-open" aria-haspopup="dialog" aria-label="LANdrop engineering details">
+          <span class="cover lan"><svg viewBox="0 0 320 200" aria-hidden="true">
+              <g transform="rotate(-7 146 98)">
+                <rect x="48" y="49" width="160" height="102" rx="9" fill="#50ba91"/>
+                <rect x="57" y="58" width="142" height="83" rx="3" fill="#f7ffef"/>
+                <path d="M48 148h160l17 14v5H31v-5Z" fill="#84e0af"/>
+                <path d="M108 149h41l5 6h-51Z" fill="#fff"/>
+                <path d="M85 84h25l7 8h29v32H85Z" fill="#ffd37f"/><path d="M85 97h66l-6 27H85Z" fill="#ffb24c"/>
+              </g>
+              <g transform="rotate(9 246 110)">
+                <rect x="211" y="62" width="63" height="112" rx="9" fill="#28a879"/>
+                <rect x="217" y="68" width="51" height="91" rx="5" fill="#ecfff7"/>
+                <path d="M238 166h10m-18-53 9 9 17-20" stroke-width="5"/>
+              </g>
+              <path d="M167 32q43-30 80 9m-18-1 18 2-1-17M198 103h-33l10-10m-10 10 10 10" stroke-width="5"/>
+            </svg></span>
+          <span class="name">LANdrop <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button></h3>
+        <p class="summary">Moving files between a phone and a computer can require a cloud upload. LANdrop streams files over local Wi-Fi and keeps clipboards in sync using WebSockets.</p>
+        <p class="stack">Python · FastAPI · SQLite · WebSockets · aiofiles · pytest · uv</p>
+        <p class="note" data-dialog-note><strong>Trusted local networks only.</strong> No application-level authentication or encryption.</p>
+        <div class="project-actions">
+          <button class="details" aria-haspopup="dialog" aria-label="Engineering details for LANdrop">Engineering details →</button>
+          <a class="source" href="https://github.com/vishvas2001/LANdrop" target="_blank" rel="noopener noreferrer" aria-label="LANdrop on GitHub"><svg aria-hidden="true"><use href="#github"/></svg> GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-    </header>
+        <template>
+          <h3>Engineering decisions</h3>
+          <ul>
+            <li>Asynchronous file operations stream uploads in 64 KB chunks to limit memory use.</li>
+            <li>A QR code helps devices connect. WebSockets send clipboard changes to connected browsers.</li>
+            <li>SQLite tracks file metadata and expiry. Files expire automatically, and users can download several at once as a ZIP.</li>
+            <li>Automated tests exercise the API and database operations.</li>
+          </ul>
 
-    <!-- About -->
-    <section class="section" id="about">
-        <div class="section-header reveal">
-            <h2>Who Am I?</h2>
-            <div class="section-line"></div>
+        </template>
+      </article>
+      <article>
+        <h3><button class="project-open" aria-haspopup="dialog" aria-label="MultiModel Research Agent engineering details">
+          <span class="cover research"><svg viewBox="0 0 320 200" aria-hidden="true">
+            <g transform="rotate(-10 105 97)">
+              <rect x="56" y="32" width="102" height="136" rx="9" fill="#49b9d8"/>
+              <path d="M48 29q0-7 7-7h69l25 25v103q0 7-7 7H55q-7 0-7-7Z" fill="#fffaf1"/>
+              <path d="M124 22v25h25" fill="#b1e7fa"/>
+              <rect x="61" y="74" width="75" height="16" rx="3" fill="#ffda6e" stroke="none"/>
+              <path d="M66 48h31M66 65h58M66 82h64M66 99h47M66 116h65M66 133h27" stroke-width="4"/>
+            </g>
+            <g transform="rotate(15 222 78)">
+              <circle cx="222" cy="78" r="51" fill="#62cbed"/>
+              <ellipse cx="222" cy="78" rx="23" ry="51"/>
+              <path d="M171 78h102m-93-29q42 22 84 0m-84 58q42-22 84 0M222 27v102"/>
+            </g>
+            <g transform="rotate(6 175 135)">
+              <path d="M126 102h96q12 0 12 12v34q0 11-12 11h-48l-26 19v-19h-22q-12 0-12-11v-34q0-12 12-12Z" fill="#fffaf1"/>
+              <path d="M132 138v-10q0-9 9-10m-9 11h10v10h-10Zm19 0v-10q0-9 9-10m-9 11h10v10h-10Z" fill="#192032"/>
+              <circle cx="202" cy="131" r="18" fill="#ffda6e"/>
+              <path d="m193 131 6 6 11-13" stroke-width="4"/>
+            </g>
+          </svg></span>
+          <span class="name">MultiModel Research Agent <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button></h3>
+        <p class="summary">Private-Pulse answers questions from PDFs or web search. Readers can check the exact passage behind an answer, down to the page or URL.</p>
+        <p class="stack">Python 3.12 · FastAPI · LangGraph · FAISS · Ollama · Streamlit · uv</p>
+        <p class="note">Local Qwen3 passed <strong>19 of 25 answer and citation checks</strong> and abstained on all five unsupported questions using fixed evidence.</p>
+        <div class="project-actions">
+          <button class="details" aria-haspopup="dialog" aria-label="Engineering details for MultiModel Research Agent">Engineering details →</button>
+          <a class="source" href="https://github.com/vishvas2001/MultiModel-Research-Agent/tree/8e318dde2da30d4c409b9e52a613867b192ebae3" target="_blank" rel="noopener noreferrer" aria-label="MultiModel Research Agent on GitHub, evaluated version"><svg aria-hidden="true"><use href="#github"/></svg> GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        
-        <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 30px;" class="about-grid">
-            <div class="glass-panel reveal">
-                <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">I'm a data-driven developer based in <strong>Gujarat, India</strong>. My focus is on understanding the "Why" behind the data, applying correct ML techniques, and deploying them to solve actual problems.</p>
-                <div style="font-style: italic; color: var(--accent-primary); border-left: 2px solid var(--accent-primary); padding-left: 15px;">
-                    "My focus isn't just on model accuracy, but on model interpretability and real-world deployment impact."
-                </div>
-            </div>
-            
-            <div class="stat-grid reveal">
-                <div class="stat-card"><h3>2026</h3><p>Graduating Year</p></div>
-                <div class="stat-card"><h3>8.58</h3><p>Current CGPA</p></div>
-                <div class="stat-card"><h3>10+</h3><p>ML Modules</p></div>
-                <div class="stat-card"><h3>3+</h3><p>Live Projects</p></div>
-            </div>
+        <template>
+          <h3>Engineering decisions</h3>
+          <ul>
+            <li>SHA-256 detects duplicate PDFs. An atomic snapshot keeps vectors and page metadata together across restarts.</li>
+            <li>FAISS retrieves the three closest passages. LangGraph routes weak matches to DDGS web search, which sends the full question outside the app.</li>
+            <li>FastAPI streams progress to Streamlit. The server checks the model’s citation IDs against the retrieved passages and withholds answers with missing or invalid references.</li>
+          </ul>
+          <h3>Evaluation · 30 questions</h3>
+          <table aria-label="Answers with matching citations and correct abstentions">
+            <thead><tr><th scope="col">Method</th><th scope="col">Answer + citation</th><th scope="col">Abstained</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Offline extractor</th><td>19/25</td><td>2/5</td></tr>
+              <tr><th scope="row">Qwen3 1.7B</th><td>19/25</td><td>5/5</td></tr>
+            </tbody>
+          </table>
+          <p>Both runs used lexical retrieval and frozen web snippets. The offline run replaced the model with a sentence extractor. The second ran Qwen3 locally through Ollama.</p>
+          <p>The checks looked for an expected phrase in the answer and the labeled source. All five paraphrased PDF questions fell back to web search. The benchmark did not measure live search quality.</p>
+          <h3>Testing</h3>
+          <p>GitHub Actions passed 34 tests and skipped the opt-in Ollama test. The project README reports 35 of 35 passing with Ollama enabled.</p>
+        </template>
+      </article>
+      <article>
+        <h3><button class="project-open" aria-haspopup="dialog" aria-label="TextLens API engineering details">
+          <span class="cover pulse"><svg viewBox="0 0 320 200" aria-hidden="true"><g transform="rotate(10 160 100)"><rect x="98" y="27" width="122" height="146" rx="9" fill="#ff8767"/><rect x="88" y="19" width="123" height="146" rx="9" fill="#fff9ec"/><path d="M106 45h44m-44 15h85m-85 15h73m-73 15h62m-62 15h85m-85 15h77m-77 15h48" stroke-width="4"/></g><path d="m200 124 42 40" stroke-width="15"/><circle cx="178" cy="101" r="43" fill="#ff7244"/><circle cx="178" cy="101" r="34" fill="#fff9ec"/><path d="M151 104h12l6-12 9 22 9-26 5 16h12" stroke-width="4"/></svg></span>
+          <span class="name">TextLens API <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button></h3>
+        <p class="summary">How much vocabulary do two texts share? TextLens counts word frequencies and compares unique words using Jaccard similarity.</p>
+        <p class="stack">Python · FastAPI · Pydantic · pytest · Docker · Ruff · uv</p>
+        <p class="note" data-dialog-note><strong>Lexical similarity</strong> measures word overlap. Two texts can express the same idea using different words.</p>
+        <div class="project-actions">
+          <button class="details" aria-haspopup="dialog" aria-label="Engineering details for TextLens API">Engineering details →</button>
+          <a class="source" href="https://github.com/vishvas2001/TextLens_API" target="_blank" rel="noopener noreferrer" aria-label="TextLens API on GitHub"><svg aria-hidden="true"><use href="#github"/></svg> GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-    </section>
+        <template>
+          <h3>Engineering decisions</h3>
+          <ul>
+            <li>Hash-based counting tracks frequent words. The API also reports word and character counts, vocabulary size and average word length.</li>
+            <li>Set intersection and union give the Jaccard score and a list of shared words. An empty union returns zero.</li>
+            <li>Pydantic validates requests and responses. Input limits bound the text each request can process.</li>
+            <li>Docker packages the API. Continuous integration runs automated checks, including unit and API tests.</li>
+          </ul>
 
-    <!-- Skills -->
-    <section class="section" id="skills">
-        <div class="section-header reveal">
-            <h2>Technical Stack</h2>
-            <div class="section-line"></div>
+        </template>
+      </article>
+      <article>
+        <h3><button class="project-open" aria-haspopup="dialog" aria-label="Model Failure Analyzer engineering details">
+          <span class="cover model"><svg viewBox="0 0 320 200" aria-hidden="true">
+              <g transform="rotate(-8 150 100)">
+                <rect x="76" y="31" width="164" height="144" rx="10" fill="#9b79e7"/>
+                <rect x="68" y="24" width="164" height="144" rx="10" fill="#fffaf1"/>
+                <path d="M69 50h162M83 37h1m10 0h1m10 0h1" stroke-width="4"/>
+                <rect x="88" y="66" width="54" height="36" rx="4" fill="#97dab3"/>
+                <rect x="149" y="66" width="54" height="36" rx="4" fill="#ff986f"/>
+                <rect x="88" y="109" width="54" height="36" rx="4" fill="#ffce9a"/>
+                <rect x="149" y="109" width="54" height="36" rx="4" fill="#97dab3"/>
+                <path d="m107 84 6 6 11-12m44 48 6 6 11-12m-76 1 12 12m0-12-12 12" stroke-width="4"/>
+              </g>
+              <circle cx="175" cy="81" r="30" stroke-width="8"/><path d="m196 102 46 46" stroke-width="13"/><path d="m167 73 16 16m0-16-16 16" stroke-width="5"/>
+              <path d="m225 38 14-15m-2 30 21-4M210 28l1-16" stroke-width="4"/>
+            </svg></span>
+          <span class="name">Model Failure Analyzer <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button></h3>
+        <p class="summary">Accuracy alone can hide costly classification mistakes. This educational project compares three tree-based models and finds the test cases they all misclassify.</p>
+        <p class="stack">Python · scikit-learn · Pandas · NumPy · Streamlit · uv</p>
+        <p class="note"><strong>3 vs. 18 incorrect approvals</strong> for Random Forest and Gradient Boosting on 1,068 held-out samples.</p>
+        <div class="project-actions">
+          <button class="details" aria-haspopup="dialog" aria-label="Engineering details for Model Failure Analyzer">Engineering details →</button>
+          <a class="source" href="https://github.com/vishvas2001/Model_Failure_Analyzer-Loan-Approval-Model/tree/4dccfcb97eb1698cabcfd0d9c6275051110094e7" target="_blank" rel="noopener noreferrer" aria-label="Model Failure Analyzer on GitHub, evaluated version"><svg aria-hidden="true"><use href="#github"/></svg> GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-
-        <div class="skills-container">
-            <!-- Languages -->
-            <div class="skill-group reveal">
-                <h3><i class="fas fa-code"></i> Languages</h3>
-                <div class="skill-boxes">
-                    <div class="skill-box"><i class="fab fa-python"></i><span>Python</span></div>
-                    <div class="skill-box"><i class="fas fa-database"></i><span>SQL</span></div>
-                    <div class="skill-box"><span>C++</span></div>
-                </div>
-            </div>
-
-            <!-- ML Stack -->
-            <div class="skill-group reveal">
-                <h3><i class="fas fa-brain"></i> ML & Data Science</h3>
-                <div class="skill-boxes">
-                    <div class="skill-box"><span>Regression</span></div>
-                    <div class="skill-box"><span>EDA</span></div>
-                    <div class="skill-box"><span>Feature Engineering</span></div>
-                    <div class="skill-box"><span>NumPy</span></div>
-                    <div class="skill-box"><i class="fas fa-project-diagram"></i><span>Scikit-Learn</span></div>
-                </div>
-            </div>
-
-            <!-- Tools -->
-            <div class="skill-group reveal">
-                <h3><i class="fas fa-tools"></i> Deployment & Tools</h3>
-                <div class="skill-boxes">
-                    <div class="skill-box"><i class="fas fa-cloud-upload-alt"></i><span>Streamlit</span></div>
-                    <div class="skill-box"><i class="fas fa-code-branch"></i><span>GitHub</span></div>
-                    <div class="skill-box"><span>Git</span></div>
-                    <div class="skill-box"><span>VS Code</span></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Journey -->
-    <section class="section" id="journey">
-        <div class="section-header reveal">
-            <h2>The Journey</h2>
-            <div class="section-line"></div>
-        </div>
-
-        <div class="timeline reveal">
-            <div class="timeline-item">
-                <span class="timeline-date">2022 - 2026</span>
-                <div class="timeline-content">
-                    <h3>Bachelor of Computer Engineering</h3>
-                    <p>Gokul Global University, Siddhpur</p>
-                    <p style="font-size: 0.85rem; margin-top: 5px;">Currently maintaining a strong academic record with an 8.58 CGPA. Focused on Data Structures, Algorithms, and Machine Learning applications.</p>
-                </div>
-            </div>
-            <div class="timeline-item">
-                <span class="timeline-date">2024 - Present</span>
-                <div class="timeline-content">
-                    <h3>Specialization: Machine Learning</h3>
-                    <p>Focusing on end-to-end ML lifecycles: from raw data collection to interactive deployment using Streamlit. Building predictive models for real estate, finance, and healthcare.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="section" id="projects">
-        <div class="section-header reveal">
-            <h2>Featured Projects</h2>
-            <div class="section-line"></div>
-        </div>
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px;">
-            <div class="glass-panel project-card reveal">
-                <div class="project-tags">
-                    <span class="tag">Machine Learning</span>
-                    <span class="tag">Regression</span>
-                    <span class="tag">Streamlit</span>
-                </div>
-                <h3>House Price Prediction</h3>
-                <p style="color: var(--text-dim);">Developed an end-to-end regression system to predict residential prices. Managed data cleaning, outlier detection, and feature scaling before deploying the final model.</p>
-                <div class="project-links">
-                    <a href="https://github.com/vishvas2001/House_Price_Prediction.git" target="_blank" class="p-link"><i class="fab fa-github"></i> Source</a>
-                    <a href="https://house-price-prediction-ml-odel.streamlit.app/" target="_blank" class="p-link" style="color: var(--accent-primary);"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                </div>
-            </div>
-
-            <div class="glass-panel project-card reveal" style="border-style: dashed; opacity: 0.6;">
-                <div style="margin: auto; text-align: center;">
-                    <i class="fas fa-plus-circle" style="font-size: 2rem; color: var(--accent-primary); margin-bottom: 10px;"></i>
-                    <p>Next ML Project Coming Soon</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section" id="contact">
-        <div class="section-header reveal">
-            <h2>Get In Touch</h2>
-            <div class="section-line"></div>
-        </div>
-
-        <div class="contact-wrap">
-            <div class="reveal">
-                <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem;">Ready to build something <span class="gradient-text">intelligent?</span></h3>
-                <p style="color: var(--text-dim); margin-bottom: 2rem;">I'm looking for internships where I can apply ML knowledge to solve business problems.</p>
-                
-                <div style="display: flex; flex-direction: column; gap: 20px;">
-                    <div style="display: flex; align-items: center; gap: 15px;">
-                        <i class="fas fa-envelope" style="color: var(--accent-primary);"></i>
-                        <span>vishvasp621@gmail.com</span>
-                    </div>
-                    <div style="display: flex; align-items: center; gap: 15px;">
-                        <i class="fas fa-map-marker-alt" style="color: var(--accent-primary);"></i>
-                        <span>Unjha, Gujarat, India</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="glass-panel reveal">
-                <form id="contact-form">
-                    <div style="display:none;">
-                        <label for="hp_field">Leave this field empty</label>
-                        <input type="text" name="hp_field" id="hp_field" autocomplete="off" tabindex="-1">
-                    </div>
-                    <div class="form-group">
-                        <label for="from_name">Your Name</label>
-                        <input type="text" id="from_name" name="from_name" class="form-control" placeholder="Full Name" required aria-required="true">
-                    </div>
-                    <div class="form-group">
-                        <label for="from_email">Email Address</label>
-                        <input type="email" id="from_email" name="from_email" class="form-control" placeholder="email@example.com" required aria-required="true">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" class="form-control" rows="4" placeholder="How can I help you?" required aria-required="true"></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary" id="submit-btn" style="width: 100%; justify-content: center;">
-                        Send Message <i class="fas fa-paper-plane" aria-hidden="true"></i>
-                    </button>
-                    <p id="form-message" style="margin-top: 15px; text-align: center; display: none;" role="status" aria-live="polite" tabindex="-1"></p>
-                </form>
-            </div>
-        </div>
-    </section>
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <div class="social-links">
-            <a href="https://www.linkedin.com/in/vishvas-parmar-1809b0280" target="_blank" class="social-btn" aria-label="Vishvas on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-            <a href="https://github.com/vishvas2001" target="_blank" class="social-btn" aria-label="Vishvas on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">Designed & Built by Vishvas Parmar</p>
-        <p style="color: var(--text-muted); font-size: 0.8rem;">&copy; 2026 • All Rights Reserved</p>
-    </footer>
-
-    <script src="script.js">
-        // --- Navigation Scroll Effect ---
-        window.addEventListener('scroll', () => {
-            const navbar = document.getElementById('navbar');
-            const btp = document.getElementById('backToTop');
-            
-            if (window.scrollY > 50) navbar.classList.add('scrolled');
-            else navbar.classList.remove('scrolled');
-            
-            if (window.scrollY > 500) btp.style.display = 'flex';
-            else btp.style.display = 'none';
-        });
-
-        // --- Back to Top Action ---
-        document.getElementById('backToTop').onclick = () => window.scrollTo(0,0);
-
-        // --- Mobile Menu Toggle ---
-        const mobileToggle = document.getElementById('mobile-toggle');
-        const navLinks = document.getElementById('nav-links');
-        
-        mobileToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            mobileToggle.querySelector('i').classList.toggle('fa-bars');
-            mobileToggle.querySelector('i').classList.toggle('fa-times');
-        });
-
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                mobileToggle.querySelector('i').classList.add('fa-bars');
-                mobileToggle.querySelector('i').classList.remove('fa-times');
-            });
-        });
-
-        // --- Intersection Observer for Reveals ---
-        const observerOptions = { threshold: 0.15 };
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = "1";
-                    entry.target.style.transform = "translateY(0)";
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.reveal').forEach(el => {
-            el.style.opacity = "0";
-            el.style.transform = "translateY(40px)";
-            el.style.transition = "all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1)";
-            observer.observe(el);
-        });
-
-        // --- Contact Form Handling ---
-        const form = document.getElementById('contact-form');
-        const submitBtn = document.getElementById('submit-btn');
-        const formMessage = document.getElementById('form-message');
-        const originalBtnHTML = submitBtn.innerHTML;
-
-        form.addEventListener('submit', function(e) {
-            e.preventDefault();
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-
-            emailjs.sendForm('service_blqdvmp', 'template_jgv2efa', this)
-                .then(() => {
-                    formMessage.style.display = 'block';
-                    formMessage.style.color = '#10b981';
-                    formMessage.innerText = 'Message sent successfully! ✨';
-                    form.reset();
-                    submitBtn.disabled = false;
-                    submitBtn.innerHTML = originalBtnHTML;
-                    setTimeout(() => { formMessage.style.display = 'none'; }, 5000);
-                }, (error) => {
-                    formMessage.style.display = 'block';
-                    formMessage.style.color = '#ef4444';
-                    formMessage.innerText = 'Failed to send message.';
-                    submitBtn.disabled = false;
-                    submitBtn.innerHTML = originalBtnHTML;
-                });
-        });
-    </script>
-</body>
-</html>
+        <template>
+          <h3>Engineering decisions</h3>
+          <ul>
+            <li>A shared preprocessing pipeline and reproducible stratified split give Decision Tree, Random Forest and Gradient Boosting the same evaluation data.</li>
+            <li>Confusion matrices separate error types. Intersecting sets of sample IDs reveals common failures.</li>
+            <li>A Streamlit interface lets visitors try individual classifications.</li>
+          </ul>
+          <h3>Held-out evaluation · 1,068 samples</h3>
+            <ul><li>Random Forest achieved 99.26% recall for the rejected class. Gradient Boosting achieved 98.13% overall accuracy.</li>
+            <li>Random Forest made 3 incorrect approvals versus 18 for Gradient Boosting, a reduction of 83.33%.</li>
+            <li>All three classifiers incorrectly approved the same three samples.</li></ul>
+            <p>This educational comparison evaluates dataset labels. It does not estimate real-world credit risk or predict loan defaults.</p>
+        </template>
+      </article>
+    </div>
+    <div class="catalog-head">
+      <h3>More projects</h3>
+      <a href="https://github.com/vishvas2001" class="source">Explore my GitHub ↗</a>
+    </div>
+    <div class="catalog">
+        <a href="https://github.com/vishvas2001/Chat_with_PDF_RAG_Sysytem" target="_blank" rel="noopener noreferrer">
+          <strong>Local PDF Assistant</strong><span>Ask questions about a PDF and trace answers back to individual pages using local models.</span><b><svg><use href="#github"/></svg>GitHub ↗</b>
+        </a>
+        <a href="https://github.com/vishvas2001/RAG-Based-AI-Assistant" target="_blank" rel="noopener noreferrer">
+          <strong>Video Teaching Assistant</strong><span>Find the lesson and timestamp that answer a question using Whisper transcripts and semantic search.</span><b><svg><use href="#github"/></svg>GitHub ↗</b>
+        </a>
+        <a href="https://github.com/vishvas2001/movie_recommender" target="_blank" rel="noopener noreferrer">
+          <strong>Cinema Match</strong><span>Recommend movies using weighted ratings for new viewers and rating correlations for personalized picks.</span><b><svg><use href="#github"/></svg>GitHub ↗</b>
+        </a>
+    </div>
+  </section>
+  <section class="bound block" id="skills">
+    <h2>Technical skills <svg aria-hidden="true"><use href="#spark"/></svg></h2>
+    <div class="skills">
+      <div><h3>Backend Development</h3><ul>
+        <li><img src="icons/python.svg" alt="" width="24" height="24">Python</li>
+        <li><img src="icons/fastapi.svg" alt="" width="24" height="24">FastAPI</li>
+        <li><img src="icons/rest.svg" alt="" width="24" height="24">REST APIs</li>
+        <li><img src="icons/pydantic.svg" alt="" width="24" height="24">Pydantic</li>
+        <li><img src="icons/websockets.svg" alt="" width="24" height="24">WebSockets</li>
+        <li><img src="icons/sql.svg" alt="" width="24" height="24">SQL</li>
+      </ul></div>
+      <div><h3>Applied AI and Machine Learning</h3><ul>
+        <li><img src="icons/llm.svg" alt="" width="24" height="24">LLM integration</li>
+        <li><img src="icons/rag.svg" alt="" width="24" height="24">RAG</li>
+        <li><img src="icons/langchain.svg" alt="" width="24" height="24">LangChain</li>
+        <li><img src="icons/langgraph.svg" alt="" width="24" height="24">LangGraph</li>
+        <li><img src="icons/ollama.svg" alt="" width="24" height="24">Ollama</li>
+        <li><img src="icons/faiss.svg" alt="" width="24" height="24">FAISS</li>
+        <li><img src="icons/scikitlearn.svg" alt="" width="24" height="24">scikit-learn</li>
+        <li><img src="icons/pandas.svg" alt="" width="24" height="24">Pandas</li>
+        <li><img src="icons/numpy.svg" alt="" width="24" height="24">NumPy</li>
+      </ul></div>
+      <div><h3>Databases</h3><ul>
+        <li><img src="icons/sqlite.svg" alt="" width="24" height="24">SQLite</li>
+        <li><img src="icons/mysql.svg" alt="" width="24" height="24">MySQL</li>
+        <li><img src="icons/chromadb.svg" alt="" width="24" height="24">ChromaDB</li>
+      </ul></div>
+      <div><h3>Engineering Tools</h3><ul>
+        <li><img src="icons/git.svg" alt="" width="24" height="24">Git and GitHub</li>
+        <li><img src="icons/docker.svg" alt="" width="24" height="24">Docker</li>
+        <li><img src="icons/pytest.svg" alt="" width="24" height="24">pytest</li>
+        <li><img src="icons/ruff.svg" alt="" width="24" height="24">Ruff</li>
+        <li><img src="icons/uv.svg" alt="" width="24" height="24">uv</li>
+        <li><img src="icons/githubactions.svg" alt="" width="24" height="24">GitHub Actions</li>
+      </ul></div>
+    </div>
+  </section>
+  <section class="bound block" id="education">
+    <h2>Education <svg aria-hidden="true"><use href="#spark"/></svg></h2>
+    <div class="degree">
+      <div><h3>Bachelor of Engineering in Computer Engineering</h3><p>Gokul Global University · 2022–2026</p></div>
+      <p>Final CGPA <strong>8.79/10</strong></p>
+    </div>
+  </section>
+  <section class="bound block" id="experience" hidden><h2>Experience <svg><use href="#spark"/></svg></h2><div id="jobs"></div></section>
+</main>
+<footer id="contact"><div class="bound">
+  <div class="script">Contact me</div>
+  <h2>Let’s talk.</h2>
+  <p>Have an opening in software engineering, Python backend development or applied AI?</p>
+  <div class="mail"><a href="mailto:vishvasp621@gmail.com">vishvasp621@gmail.com <svg><use href="#arrow"/></svg></a>
+    <button id="copy" aria-label="Copy email address" title="Copy email address"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4 16H3V3h13v1"/></svg></button><small role="status"></small>
+  </div>
+  <div class="bottom"><a href="https://github.com/vishvas2001">GitHub ↗</a><a href="https://www.linkedin.com/in/vishvas-parmar-1809b0280">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
+<dialog aria-labelledby="project-name">
+  <div class="dialog-inner">
+    <form method="dialog"><button aria-label="Close project details">×</button></form>
+    <div id="art"></div>
+    <div class="description">
+      <h2 id="project-name" tabindex="-1"></h2>
+      <div id="engineering"></div>
+      <div class="project-actions"><button id="next">Next project →</button></div>
+    </div>
+  </div>
+</dialog>
+</body></html>

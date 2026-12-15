@@ -1,0 +1,22 @@
+# Local environment and hosting configuration
+.env
+.env.*
+.vercel/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local editing and verification artifacts
+editor-state.json*
+editor.py
+editor.html
+Edit portfolio.cmd
+__pycache__/
+check_*.py
+previews/
+*.zip
+*.tmp
+*.log
+*.key
+*.pem
